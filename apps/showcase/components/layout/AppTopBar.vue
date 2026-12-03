@@ -148,12 +148,8 @@ export default {
         return {
             versions: [
                 {
-                    name: 'v5',
-                    url: 'https://primevue.dev'
-                },
-                {
                     name: 'v4',
-                    url: 'https://primevue.org'
+                    url: 'https://v4.primevue.org'
                 },
                 {
                     name: 'v3',
