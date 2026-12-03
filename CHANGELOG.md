@@ -1,5 +1,8 @@
 # Changelog
 
+> [!NOTE]
+> Starting with PrimeVue 5, the changelog is available at [primevue.dev/changelog](https://primevue.dev/changelog/). This file covers PrimeVue 4.x and earlier only.
+
 ## [4.5.5](https://github.com/primefaces/primevue/tree/4.5.5) (2026-04-08)
 
 [Full Changelog](https://github.com/primefaces/primevue/compare/4.5.4...4.5.5)

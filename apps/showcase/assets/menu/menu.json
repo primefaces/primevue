@@ -11,10 +11,6 @@
                 {
                     "name": "Setup",
                     "to": "/setup"
-                },
-                {
-                    "name": "Playground",
-                    "to": "/playground"
                 }
             ]
         },
@@ -76,7 +72,6 @@
         {
             "name": "AI Tools",
             "icon": "pi pi-sparkles",
-            "badge": "NEW",
             "children": [
                 {
                     "name": "LLMs.txt",
@@ -527,8 +522,7 @@
                 },
                 {
                     "name": "Animations",
-                    "to": "/guides/animations",
-                    "badge": "NEW"
+                    "to": "/guides/animations"
                 },
                 {
                     "name": "Dynamic Imports",
@@ -587,7 +581,7 @@
             "children": [
                 {
                     "name": "Overview",
-                    "to": "/uikit"
+                    "href": "https://primeui.store/uikit"
                 },
                 {
                     "name": "Guide v4",
@@ -605,7 +599,7 @@
             "children": [
                 {
                     "name": "Overview",
-                    "to": "/designer"
+                    "href": "https://primeui.store/designer"
                 },
                 {
                     "name": "Guide",
@@ -629,13 +623,12 @@
         {
             "name": "PrimeBlocks",
             "icon": "pi pi-server",
-            "href": "https://primeblocks.org"
+            "href": "https://primeblocks.dev"
         },
         {
             "name": "Store",
             "href": "https://primeui.store",
-            "icon": "pi pi-shopping-bag",
-            "badge": "NEW"
+            "icon": "pi pi-shopping-bag"
         },
         {
             "name": "Support",
@@ -648,10 +641,6 @@
                 {
                     "name": "Forum",
                     "href": "https://github.com/orgs/primefaces/discussions"
-                },
-                {
-                    "name": "PRO Support",
-                    "to": "/support"
                 }
             ]
         },
@@ -661,11 +650,7 @@
             "children": [
                 {
                     "name": "About Us",
-                    "to": "/team"
-                },
-                {
-                    "name": "Roadmap",
-                    "to": "/roadmap"
+                    "href": "https://primeui.dev/company"
                 },
                 {
                     "name": "Source Code",
@@ -676,21 +661,8 @@
                     "href": "https://github.com/primefaces/primevue/blob/master/CHANGELOG.md"
                 },
                 {
-                    "name": "Contribution",
-                    "to": "/contribution",
-                    "icon": "pi pi-users"
-                },
-                {
                     "name": "Twitter",
                     "href": "https://twitter.com/primevue"
-                },
-                {
-                    "name": "Newsletter",
-                    "href": "https://www.primefaces.org/newsletter"
-                },
-                {
-                    "name": "PrimeGear",
-                    "href": "https://gear.primefaces.org"
                 }
             ]
         }
